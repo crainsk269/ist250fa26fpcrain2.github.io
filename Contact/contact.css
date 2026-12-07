@@ -1,0 +1,158 @@
+/* Contact Page CSS */
+
+#contact-body {
+  background: linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.9)), url("../Images/various_comics2.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+#contact-header, #contact-footer {
+  background-color: darkblue;  
+  border: 5px solid darkred;
+  color: yellow;
+  font-size: 20px;
+  text-align: center;
+}
+
+#contact-header {
+  padding: 10px;
+}
+
+#contact-footer {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  position: fixed;
+  align-items: center;
+  width: 100%;
+  height: auto;
+  bottom: 0;
+  left: 0;
+  box-sizing: border-box;
+}
+
+.contact-info p {
+  text-align: left;
+  padding-left: 80px;
+}
+
+#contact-header > nav {
+  background-color: darkblue;
+  padding: 10px;
+  text-align: center;
+}
+
+#contact-header > nav a {
+  color: whitesmoke;
+  text-decoration: none;
+  padding: 8px 24px;
+  margin: 0 8px;
+  font-weight: bold;
+}
+
+#contact-header > nav a:hover {
+  color: red;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+.form-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: whitesmoke;
+    width: 100%;
+    max-width: 600px;
+    padding: 20px;
+    border: 1px solid lightgray;
+    border-radius: 12px;
+}
+
+ul {
+    list-style-type: none;
+}
+
+h2 {
+  margin-bottom: 24px;
+  font-size: 1.5rem;
+  color: black;
+}
+
+.form-group {
+  margin-bottom: 18px;
+  flex: 1;
+}
+
+.form-row {
+  display: flex;
+  gap: 16px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid lightgray;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: inherit;
+  background-color: white;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus {
+  outline: none;
+  border-color: #0476F2;
+  box-shadow: 0 0 0 3px rgba(0, 102, 204, 0.15);
+}
+
+.submit-button {
+  width: 100%;
+  padding: 12px;
+  background-color: #0476F2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: background-color 0.2s;
+}
+
+.submit-button:hover {
+  background-color: blue;
+}
+
+.contact-info a {
+  color: yellow;
+}
+
+.message {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: whitesmoke;
+  color: darkblue;
+  border: 3px solid darkred;
+  border-radius: 12px;
+  width: 400px;
+  margin-top: 180px;
+}
+
+.hidden {
+  display: none;
+}

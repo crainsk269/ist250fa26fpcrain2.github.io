@@ -1,0 +1,81 @@
+/* History CSS */
+
+#history-body {
+  background: linear-gradient(rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.8)), url("../Images/dc_comics.png");
+  background-repeat: repeat;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#history-header, #history-footer {
+  background-color: darkblue;  
+  border: 5px solid darkred;
+  color: yellow;
+  font-size: 20px;
+  padding: 10px;
+  text-align: center;
+}
+
+#history-header > nav {
+  background-color: darkblue;
+  padding: 10px;
+  text-align: center;
+}
+
+#history-header > nav a {
+  color: whitesmoke;
+  text-decoration: none;
+  padding: 8px 24px;
+  margin: 0 8px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#history-header > nav a:hover {
+  color: red;
+}
+
+.history-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.image-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid gray;
+    border-radius: 12px;
+    background-color: #e8e8e8;
+    width: 1000px;
+    padding: 20px;
+}
+
+.photo-1, .photo-2, .photo-3 {
+    float: left;
+    margin: 20px;
+    width: 250px;
+    border-radius: 4px;
+}
+
+.p1-container, .p2-container, .p3-container {
+    display: flex;
+    justify-content: space-evenly;
+    border: 1px solid gray;
+    border-radius: 12px;
+    background-color: #e8e8e8;
+    margin: 20px;
+    width: 900px;
+}
+
+.p1-container p, .p2-container p, .p3-container p {
+    display: flex;
+    text-align: left;
+    border: 1px solid gray;
+    background-color: whitesmoke;
+    border-radius: 4px;
+    padding: 4px;
+    margin: 20px 10px;
+}

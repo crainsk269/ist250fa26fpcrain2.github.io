@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>History of Comics</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="stylesheet" href="https://googleapis.com">
+        <link rel="stylesheet" type="text/css" href="../style.css">
+        <link rel="stylesheet" type="text/css" href="contact.css">
+
+        <!-- TODO: Download bootstrap.min.css and bootstrap.bundle.min.js -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+            rel="stylesheet" crossorigin="anonymous"
+            integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN">
+   
+        <script src="script.js" defer></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+            crossorigin="anonymous"></script>
+    </head>
+
+    <body id="contact-body">
+        <header id="contact-header" class="head">
+            <h1>Contact Us</h1>
+            <nav>
+                <a href="../index.html">Home</a>
+                <a href="../DC/dc.html">DC Comics</a>
+                <a href="../Marvel/marvel.html">Marvel Comics</a>
+                <a href="../Collections/collection.html">Collector's List</a>
+                <a href="../History/history.html">History</a>
+                <a href="contact.html">Contact Us</a>
+            </nav>
+        </header>
+
+        <main class="contact-container">
+            
+            <form id="contact-form" class="form-container">
+                <h3>Contact Information</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="first-name">First Name</label>
+                            <input type="text" id="first-name" name="first_name" placeholder="First Name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="last-name">Last Name</label>
+                            <input type="text" id="last-name" name="last_name" placeholder="Last Name" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="address">Street Address</label>
+                            <input type="text" id="address" name="address" placeholder="Address" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="apt_no">Apt. No.</label>
+                            <input type="text" id="apt_no" name="apt_no" placeholder="Apt. No.">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="city">City</label>
+                            <input type="text" id="city" name="city" placeholder="City" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="state">State</label>
+                            <input type="text" id="state" name="state" placeholder="State" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="zip">ZIP Code</label>
+                            <input type="text" id="zip" name="zip" placeholder="Zip Code" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="Email Address" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="Phone Number (Optional)">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contact-interest" class="col-form-label">I'm interested in...</label>
+                        <select class="form-control" id="contact-interest">
+                            <option>Choose One</option>
+                            <option>DC Comics Only</option>
+                            <option>Marvel Comics Only</option>
+                            <option>ALL Comics</option>
+                        </select>
+                    </div>
+
+                <button type="submit" class="submit-button">Save Contact Info</button>
+
+            </form>
+
+            <div id="thank-you" class="message hidden">
+                <h3>Thank you!</h3>
+                <p>Your information has been received.</p>
+                <p>We will contact to you shortly.</p>
+            </div>
+
+        </main>
+
+        <footer id="contact-footer" class="foot">
+            <div class="contact-info">
+                <p>Email: <a href="mailto:info@samscomicbookcollectibles.com">info@samscomicbookcollectibles.com</a></p>
+                <p>Phone: (213) 645-0879</p>
+                <p>Address: 121 Main Street, Smallville, PA 13579</p>
+            </div>
+            <p>&copy; 2026 Sam's Comic Book Collectibles. All rights reserved.</p>
+        </footer>
+
+    </body>
+
+</html>

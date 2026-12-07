@@ -1,0 +1,67 @@
+/* DC Comics Page CSS */
+
+#dc-body {
+  background: linear-gradient(rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.7)), url("../Images/dc_heroes.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+#dc-header, #dc-footer {
+  border: 5px solid #0476F2;
+  background-color: whitesmoke;
+  color: #0476F2;
+  font-size: 20px;
+  padding: 10px;
+  text-align: center;
+}
+
+#dc-header > nav {
+  padding: 10px;
+  text-align: center;
+}
+
+#dc-header > nav a {
+  color: #0476F2;
+  text-decoration: none;
+  padding: 8px 24px;
+  margin: 0 8px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#dc-header > nav a:hover {
+  color: red;
+}
+
+.dc-container {
+    display: flex;
+    gap: 20px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: stretch;
+    padding: 20px;
+}
+
+.dc-img {
+    display: block;
+    width: 250px;
+    height: auto;
+    aspect-ratio: 2/3;
+    border: 3px solid #0476F2;
+    object-fit: cover;
+}
+
+.dc-img:hover {
+    transform: scale(1.1);
+    transition: transform 0.3s ease-in-out;
+}
+
+.dc-container > div {
+    text-align: center;
+    font-family: aptos;
+    font-size: 20px;
+    color: black;
+    font-weight: bold;
+}

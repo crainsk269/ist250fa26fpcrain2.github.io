@@ -1,0 +1,111 @@
+/* Comparison Table CSS */
+
+#collections-body {
+  background: linear-gradient(rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.8)), url("../Images/various_comics.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+#collections-header, #collections-footer {
+  background-color: darkblue;  
+  border: 5px solid darkred;
+  color: yellow;
+  font-size: 20px;
+  padding: 10px;
+  text-align: center;
+}
+
+#collections-header > nav {
+  background-color: darkblue;
+  padding: 10px;
+  text-align: center;
+}
+
+#collections-header > nav a {
+  color: whitesmoke;
+  text-decoration: none;
+  padding: 8px 24px;
+  margin: 0 8px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#collections-header > nav a:hover {
+  color: red;
+}
+
+.table-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 100px;
+    margin-top: 20px;
+    margin: 20px;
+}
+
+.table-container table {
+    width: auto;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: left;
+}
+
+th, td {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+th:nth-child(2), th:nth-child(3) {
+    text-align: center;
+}
+
+td:nth-child(1) {
+    font-style: italic;
+}
+
+td:nth-child(2), td:nth-child(3) {
+    text-align: center;
+}
+
+.marvel-title {
+    background-color: red;
+    color: white;
+    border: 2px solid black;
+    font-weight: bold;
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.marvel-table th {
+    background-color: red;
+    color: white;
+}
+
+.dc-title {
+    background-color: #0476F2;
+    color: white;
+    border: 2px solid black;
+    font-weight: bold;
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.dc-table th {
+    background-color: #0476F2;
+    color: white;
+}
+
+tr:nth-child(odd) {
+   background-color: whitesmoke;
+}
+
+tr:nth-child(even) {
+   background-color: #e8e8e8;
+}

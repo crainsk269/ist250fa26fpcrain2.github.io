@@ -1,0 +1,52 @@
+/* Website General CSS */
+
+#hp {
+  color: whitesmoke;
+  font-family: aptos;
+  font-size: 20px;
+  text-align: center;
+}
+
+h2 {
+  font-family: aptos;
+  font-size: 24px;
+  text-align: center;
+}
+
+p {
+  font-family: aptos;
+  font-size: 20px;
+  text-align: center;
+}
+
+.logo {
+  color: blue;
+  text-decoration: underline;
+  text-align: center;
+  text-shadow: 3px 3px 3px #ababab;
+}
+
+@media all and (max-width: 1024px) {
+
+    .foot {
+        display: none;
+    }
+}
+
+@media all and (max-width: 768px) {
+
+    .home-container {
+        display: none;
+    }
+
+    .foot {
+        display: none;
+    }
+}
+
+@media all and (max-width: 480px) {
+
+    .foot {
+        display: none;
+    }
+}
